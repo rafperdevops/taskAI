@@ -91,17 +91,19 @@ sudo nano /etc/systemd/system/taskai.service
 Contenido del archivo:
 
 ```ini
+  GNU nano 7.2                                       /etc/systemd/system/taskai.service                                                
 [Unit]
 Description=TaskAI Analyzer
 After=network.target
 
 [Service]
-User=www-data
-WorkingDirectory=/opt/taskai
-EnvironmentFile=/opt/taskai/.env
-ExecStart=/opt/taskai/venv/bin/uvicorn app:app --host 127.0.0.1 --port 8000
+User=ubuntu
+WorkingDirectory=/home/ubuntu/taskAI
+ExecStart=/home/ubuntu/taskAI/venv/bin/uvicorn app:app --host 0.0.0.0 --port 8000
 Restart=always
 RestartSec=5
+
+
 
 [Install]
 WantedBy=multi-user.target
