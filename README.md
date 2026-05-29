@@ -90,8 +90,7 @@ sudo nano /etc/systemd/system/taskai.service
 
 Contenido del archivo:
 
-```ini
-  GNU nano 7.2                                       /etc/systemd/system/taskai.service                                                
+```ini                                             
 [Unit]
 Description=TaskAI Analyzer
 After=network.target
